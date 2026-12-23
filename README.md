@@ -8,14 +8,14 @@
 I build and improve systems. 
 
 **Focus Areas:**
-- Backend Development
+- Backend Systems
 - ETL Pipelines
 - Workflow automations
 - AI Agent Development & Agentic AI
-- Custom predictive models using logistic regression  
-- Retrieval-augmented generation (RAG)  
+- Retrieval-augmented generation (RAG)
 - LLM API integration
-- CRM & third-party API integration 
+- CRM & Business Tools integration
+- OCR Extraction & Digital Libraries
 - End-to-End Testing & Security (QA Automation, DAST, Web App Testing)
 
 ## Technical Stack
@@ -67,9 +67,6 @@ I build and improve systems.
 <!-- Databases and vector stores -->
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
   <img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge" alt="Milvus" />
   <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
@@ -109,4 +106,4 @@ I build and improve systems.
 
 ---
 
-<p align="center"><i>Modern. Minimal. Functional.</i></p>
+<p align="center"><i>Build clean. Test well. Ship right.</i></p>
