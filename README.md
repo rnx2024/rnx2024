@@ -12,6 +12,7 @@ I build and improve systems.
 - ETL Pipelines
 - Workflow automations
 - AI Agent Development & Agentic AI
+- LLM Agents Backed by Custom Supervised ML
 - Retrieval-augmented generation (RAG)
 - LLM API integration
 - CRM & Business Tools integration
