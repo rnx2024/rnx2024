@@ -17,7 +17,7 @@ I build and improve systems.
 - LLM API integration
 - CRM & Business Tools integration
 - OCR Extraction & Digital Libraries
-- Web App Testing & Security (End-to-End Testing, QA Automation, DAST)
+- Web App QA & Security Testing (End-to-End Testing, Test Automation, AI Systems QA, SAST/DAST)
 
 ## Technical Stack
 
